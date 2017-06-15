@@ -2,7 +2,7 @@ import UIKit
 
 class ListViewController: UITableViewController {
 
-    let tagList = [Tag]() //RAVI: TODO: CREATE SOME VIEW MODEL FOR THIS
+    let tagList = [Tag]() //TODO: CREATE SOME VIEW MODEL FOR THIS
 
     override func viewDidLoad() {
         super.viewDidLoad()
