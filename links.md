@@ -28,3 +28,6 @@ https://code.tutsplus.com/tutorials/the-right-way-to-share-state-between-swift-v
 
 cookbook
 https://iswift.org/cookbook/swap-2-elements-in-array
+
+threading
+https://cocoacasts.com/choosing-between-nsoperation-and-grand-central-dispatch/ http://iosinfopot.blogspot.in/2015/08/nsthread-vs-gcd-vs-nsoperationqueue.html http://nshipster.com/nsoperation/
