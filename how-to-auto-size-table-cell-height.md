@@ -1,2 +1,2 @@
-tableView.rowHeight = UITableViewAutomaticDimension
-tableView.estimatedRowHeight = 44     
+* tableView.rowHeight = UITableViewAutomaticDimension
+* tableView.estimatedRowHeight = 44     
