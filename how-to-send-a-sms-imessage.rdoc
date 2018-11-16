@@ -1,0 +1,10 @@
+import MessageUI
+
+func sendSMS(with text: String) {
+    if MFMessageComposeViewController.canSendText() {
+        let messageComposeViewController = MFMessageComposeViewController()
+        messageComposeViewController.body = text
+        present(messageComposeViewController, animated: true, completion: nil)
+    }
+} 
+
