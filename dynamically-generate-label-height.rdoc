@@ -1,4 +1,3 @@
-`
 extension UILabel {
     var optimalHeight : CGFloat {
         get
@@ -11,8 +10,5 @@ extension UILabel {
             label.sizeToFit()
             return label.frame.height
         }
-        
     }
 }
-
-`
